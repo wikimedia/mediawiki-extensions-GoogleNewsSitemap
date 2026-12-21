@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"googlenewssitemap": "گوگل خبراں سائٹ نقشہ",
+	"googlenewssitemap-desc": "Atom/RSS فیڈ کوں گوگل خبراں سائٹ نقشے دے طور تے ݙیندے",
+	"googlenewssitemap_toomanycats": "نقص: ٻہوں زیادہ ونکیاں!",
+	"googlenewssitemap_feedtitle": "$1 {{SITENAME}} $2 فیڈ۔"
+}
